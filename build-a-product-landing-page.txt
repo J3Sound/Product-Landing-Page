@@ -1,0 +1,249 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://kit.fontawesome.com/4467c8c64a.js" crossorigin="anonymous"></script>
+  </head>
+   <body>
+<div class="grid-container">
+  <header id="header">
+    <title>Threesound Mailing List</title>
+    <nav id="nav-bar" class="nav-bar"> 
+      <img id="header-img" src="https://linktr.ee/og/image/threesound.jpg" width="200" alt="threesound profile pic"
+    loading="lazy"
+    class="logo"/>
+      <ul class="nav-list">
+        <li class="nav-l"><a class="nav-link" href="#Live_Recordings">Live Recordings</a></li>
+        <li class="nav-l">
+          <a class="nav-link" href="#Upcoming_Shows"
+            >Upcoming Shows</a>
+        </li>
+        <li class="nav-l">
+          <a class="nav-link" href="#Exclusive_Content"
+            >Exclusive Content</a>
+        </li>
+    </nav>
+  </header>
+  </div>
+    <main>
+      <section="email-submission-form">
+      <h1>Join Our Mailing List</h1>
+      <form id="form" action="https://www.freecodecamp.org/email-submit">
+      <label for="email">Enter Your Email: <input id="email" name="email" type="email" placeholder="enter your email here" required /></label>
+      <input id="submit" type="submit" value="submit"/>
+      </form>
+      </section>
+      <section>
+        <div class="icon-bb">
+          <div class="icon-cc">
+   <div class="box-1">
+    <i class="fa-solid fa-music" id="music-icon"></i>
+   <p class="icon-para">You will recieve free live recordings from our most recent shows</p>
+    </div>
+    <div class="box-2">
+    <i class="fa-solid fa-ticket" id="ticket-icon"></i>
+    <p class="icon-para">We send email blasts about all of our upcoming dates so you'll be the first to know</p>
+    </div>
+    <div class="box-3">
+    <i class="fa-solid fa-photo-film" id="photo-icon"></i>
+    <p class="icon-para">You will get exclusive photo and video content not available on our social media</p>
+    </div>
+    </div>
+    </div>
+      </section>
+      <section id="Upcoming_Shows">
+          <iframe
+            id="video"
+            src="https://www.youtube.com/embed/JSgKrJe9a08?si=f7NcyxTsdmukBDLG"
+            frameborder="0"
+            allowfullscreen
+          ></iframe>
+        </section>
+        <section id="products">
+          <div class="bottom-boxes">
+          <div class="media" id="social_media">
+            <h2 id="Exclusive_Content">Social Media</h2>
+            <div class="bottom-icons">
+            <a href="https://www.facebook.com/threesoundband/">
+           <i class="fab fa-facebook-f"></i>
+           </a>
+    
+        
+           <a href="https://x.com/Threesoundband">
+           <i class="fab fa-twitter"></i>
+           </a>
+           
+           <a href="https://www.instagram.com/threesound/">
+           <i class="fab fa-instagram"></i>
+           </a>
+           </div>
+          </div>
+          <div class="media" id="Live_Recordings">
+            <div class="level"></div>
+            <h2>Live Recordings</h2>
+            <p>Listen to our live recordings on bandcamp</p>
+            <button class="btn">Click Here To Listen</button>
+          </div>
+          <div class="media" id="YouTube_Channel">
+            <div class="level"></div>
+            <h2>Videos</h2>
+            <p>Watch our live videos on YouTube here</p>
+            <button class="btn">Click Here To Watch</button>
+          </div>
+          </div>
+        </section>
+    </main>
+    <footer>
+          <ul>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Terms</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+          <span>Copyright 2024, Threesound</span>
+        </footer>
+  </body>
+
+
+** end of index.html **
+
+** start of styles.css **
+
+* {
+  background-color: #E9FFE9;
+  font-family: Helvetica, sans-serif;
+}
+
+li {
+  list-style: none;
+}
+
+.nav-bar ul {
+  list-style: none;
+  display: flex;
+  padding-top: 5px;
+  text-indent: 20px;
+
+}
+.nav-bar ul li a {
+  text-decoration: none;
+  color: #000;
+}
+
+.nav-bar {
+  display: grid;
+  grid-template-columns: 1fr 1fr
+}
+#header-img {
+  width: 175px;
+  position: relative;
+  left: 30;
+}
+.nav-bar ul li a:hover {
+  color: #708080;
+}
+main {
+  text-align: center;
+}
+
+.icon-bb {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  flex-flow: row-wrap;
+}
+
+.box-1{
+  margin: 30px;
+}
+.box-2 {
+  margin: 30px;
+}
+.box-3 {
+  margin: 30px;
+}
+
+.icon-para {
+  display: inline;
+  padding-left: 40px;
+}
+
+.bottom-boxes {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.media {
+  margin: 40px;
+  border: solid  black 2px;
+  height: 160px;
+  width: 250px
+}
+
+.media h2 {
+  background-color: #d3d3d3;
+  margin: 0;
+}
+
+.bottom-icons {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin: 40px;
+  font-size: 40px;
+}
+
+#music-icon {
+  font-size: 40px; 
+}
+#ticket-icon {
+  font-size: 40px;
+}
+#photo-icon {
+  font-size: 40px;
+}
+
+footer {
+  background:  #d3d3d3;
+  margin: auto;
+  width: 50%;
+  padding-right:10px; 
+}
+
+footer * {
+  background:  #d3d3d3;
+}
+footer > ul {
+    display: flex;
+    justify-content: flex-end;
+    text-indent: 15px;
+}
+footer ul li a {
+  text-decoration: none;
+  color: #000;
+}
+footer > span {
+    margin-top: 5px;
+    display: flex;
+    justify-content: 
+    flex-end;
+    font-size: 0.9em;
+    color: #000;
+}
+footer ul li a:hover {
+  text-decoration: none;
+  color: #708080;
+}
+@media only screen and (max-width: 720px) {
+  .image-wrapper {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+** end of styles.css **
+
